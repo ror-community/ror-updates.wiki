@@ -3,7 +3,7 @@ Find the organization referenced in the request by:
 
 * Using the ROR ID provided in the request
 * Searching for the organization at https://ror.org/search
-* Querying the ROR API: https://api.ror.org/organizations?query=`Enter Organization Name Here`
+* Querying the ROR API: https://api.ror.org/organizations?query= `Enter Organization Name Here`
 
 Search on English and non-English names if needed. 
 
