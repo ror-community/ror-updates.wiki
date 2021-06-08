@@ -1,0 +1,121 @@
+[Overview: evaluating new organizations for ROR](#overview-evaluating-new-organizations-for-ror)  
+[Check 1. Is the organization already in ROR?](#check-1-is-the-organization-already-in-ror)  
+[Check 2. Is this a real organization?](#check-2-is-this-a-real-organization)   
+[Check 3. Is this organization in scope for ROR?](#check-3-is-this-organization-in-scope-for-ror)  
+[Checklist for evaluating new organizations](#checklist-for-evaluating-new-organizations)  
+[Guidance for evaluating common organization types](#guidance-for-evaluating-common-organization-types)   
+[Templates for frequently used comments](#templates-for-frequently-used-comments) 
+
+
+# Overview: evaluating new organizations for ROR
+
+In evaluating requests to add a new organization to ROR, there are three key things to check as part of the review process:
+1. Is it already in ROR?
+2. Is it a real organization?
+3. Is it in scope (does it meet the criteria for inclusion outlined above)?
+
+The sections below outline the basic intake approach and provide decision-making guidance.
+
+# Check 1. Is the organization already in ROR?
+Before reviewing the details of the request, make sure the organization is not already in ROR. 
+
+Look up the name of the organization in the front-end search interface (https://ror.org/search) and/or the ROR API (https://api.ror.org/organizations?query= `Enter Organization Name Here`)
+
+If the organization does not show up immediately in search results, do another sanity check to make sure it is not entered in the registry under other versions of the name, i.e.:
+* Versions of the name in multiple languages 
+* Acronyms
+
+You can also use the URL in the ROR record to help identify a match in cases where you don't find a match on the name itself. 
+
+_If the organization is not already in ROR_
+* Proceed to the next check.
+
+_If the organization is already in ROR:_
+1. Move the issue to the "Declined requests" column
+2. Apply the `already in ROR` label
+3. Close the Github issue
+
+
+# Check 2. Is this a real organization? 
+In rare cases, requests may include spam or reference fictitious organizations. In some other cases, requests may be submitted for entities that are not yet established (e.g., a Kickstarter project) or that reflect a one-person project (e.g., represented via a LinkedIn or Github profile). 
+
+Verify that the organization exists by:
+- [ ] Visiting the organization's website
+- [ ] Googling the organization's name
+- [ ] Looking up the organization in Wikipedia or Wikidata
+
+:green_circle: _If you can confirm this is a real organization:_
+* Proceed to the next check.
+
+:question: _If you aren't sure:_
+* Move the issue to the "Needs discussion" column on the Github project board. 
+ 
+# Check 3. Is this organization in scope for ROR? 
+
+Investigate the nature of the organization and the research it is involved in. The main question to address is whether the organization meets ROR's definition of "research organization," which is "any organization that conducts, produces, manages, or touches research."
+
+Go through the [checklist for evaluating new organizations](#checklist-for-evaluating-new-organizations) below in order to gather sufficient information to make a decision. 
+
+:green_circle: _If you can answer "Yes" to most or all of the questions below:_
+* Approve the request. Add a comment to the Github issue summarizing your recommendation, and move the Github issue to the next appropriate column on the project board. 
+* If you identified additional metadata about the organization not already included in the request (i.e., a Wikidata ID not previously provided), add it to the Github issue. 
+
+:large_orange_diamond: _If the results are mixed or if you have doubts or questions:_
+* Check the [guidance for evaluating common organization types](#guidance-for-evaluating-common-organization-types) below.
+
+:question: _If you still have doubts or questions:_
+* Move the issue to the "Needs discussion" column on the Github project board and explain your reasoning in a Github comment.
+
+:red_square: _If you determine the organization is not in scope:_
+* Explain your reasoning in a Github comment and move the issue to the "Ready for sign-off" column.
+
+# Checklist for evaluating new organizations
+
+| Question        | Guidance           |
+|:------------- |:-------------|
+|<ul><li>-[ ] Is the organization used as an affiliation for a journal or data publication?</li></ul>|Check publications on organization website, or search Google Scholar, Crossref, or other indexes. |
+|<ul><li>-[ ] Do organization staff use it as an affiliation?</li></ul>|Check staff profiles and publications on website, LinkedIn, or other sites.|
+|<ul><li>-[ ] Is the domain name a standalone entity (not a subdomain)?</li></ul>|A subdomain will not necessarily rule the organization out of inclusion, but further investigation may be needed.|
+|<ul><li>-[ ] Are there similar organizations already in ROR?</li></ul>|It may be helpful to find other records in ROR for similar organizations.|
+|<ul><li>-[ ] Is the organization run by more than one person?</li></ul>|The organization should be run by more than one person. Small organizations should appear to be growing.|
+|<ul><li>-[ ] Does the organization own the copyright (check bottom of webpage)?</li></ul>|Lack of a statement does not imply lack of ownership but if a statement is present, it can be helpful for evaluating the status of the organization and its relationship to other entities.|
+|<ul><li>-[ ] Is the organization stable/established?</li></ul>|The organization should be premised on long-term stability, i.e., not a grant or other term-limited project).|
+|<ul><li>-[ ] Does the organization have more than one parent?</li></ul>|If the organization has multiple parents, it may benefit from a having its own ID so it can be independently identified.|
+
+# Guidance for evaluating common organization types
+| Type of organization        | Guidance           |Examples    |
+|:------------- |:-------------|:-------------|
+|University medical center/hospital|Add to ROR (separate record from main university ID)|Ronald Reagan UCLA Medical Center (https://ror.org/04k3jt835)|
+|University medical school|_This is currently under discussion_| |
+|Research center or institute based at a university|_Add to ROR if_: publishing & using that affiliation, have separate funding source(s), dedicated staff, and/or have standalone (separate from university) website and branding.|NCEAS (UC Santa Barbara (https://ror.org/0146z4r19)|
+|Museum that is part of a university|_Add to ROR if_: they are producing research and the museum is used as an affiliation.| UC Berkeley Museum of Vertebrate Zoology (https://ror.org/01rdg4502) |
+|Library that is part of a university|_Add to ROR if_: library is separate non-campus-based unit. Otherwise, map to primary ROR ID for university.|California Digital Library (https://ror.org/03yrm5c26)|
+|University press|_Add to ROR if_: used or required as a separate affiliation for publications or grants.|Cambridge University Press (https://ror.org/03jsdjx34)<br>New York University Press (https://ror.org/01rz15025)|
+|Natural area that is part of a university |_Add to ROR if_: they are producing research and the natural area is used as an affiliation.| Arnold Arboretum<br>Harvard University|
+|National park|_Add to ROR if_: they are producing research and the park is used as an affiliation.|Yosemite National Park<br>Grand Teton National Park |
+|Corporate research consultancy|_Add to ROR if_: they are producing and publishing research.| Mountain Data Group (https://ror.org/01sah3s84)<br>Dragonfly Data Science (https://ror.org/00jsnkt88) |
+|Environmental monitoring group/project|_Add to ROR if_: they are producing or publishing research and it is an established, long-term project (already collecting data, not just a funded project).| Hummingbird Monitoring Network (https://ror.org/03kdbx663)|
+|Sub-level government agency, office, organization|_Add to ROR if_: a funding office, used as an affiliation, is a research facility, or is a government repository. If a request does not come from the requesting agency, confirm with the agency how it should be represented.| NIST Center for Neuron Research (https://ror.org/05qgcra83)|
+|Publisher/repository|_Add to ROR if_: publishing/hosting research, and/or if members publish research using this affiliation. Publishing organizations may have more than one journal title or have larger underlying structure (often employees/leaders publish research).|PLOS (https://ror.org/008zgvp64)<br>American Physical Society (https://ror.org/05j8hg602)<br>Springer Nature (https://ror.org/01ebjwm20) |
+|Journal|_Do not add to ROR if_: individual journal (ISSN is the appropriate identifier for journals).| |
+
+# Templates for frequently used comments
+## Declining a new record request because it is not a research organization (out of scope)
+> This appears to be an organization that [_describe what the organization does_]. It does not appear to be involved in research. I am unable to locate research associated with this organization. 
+Determination: This organization is not in scope because it is not considered a research organization under ROR's criteria.
+
+## Declining a new record request because it is not a top-level affiliation (out of scope)
+> This appears to be a child/subsidiary unit of [_insert name of organization/existing ROR ID_]. Research associated with this organization references the parent entity. 
+Determination: The existing parent ROR ID should be used. It is not within scope to create a separate ROR ID at this level. 
+
+## Flagging an issue for discussion at a later point
+> This appears to be a newly established organization that is not yet producing research. It should be included in ROR once it is more established and more actively producing research. 
+Determination: We will revisit this request at a later point. 
+
+## Approving a new record request:
+> This appears to be an organization that [_describe what the organization does_]. It is not already in ROR. It is in scope for ROR because it:
+> - is an established organization
+> - is a top-level organization and not a subsidiary unit
+> - is associated with research publications and/or other activities
+> [_Add additional comments about the domain, copyright, relationship to other organizations, etc., as needed_]
+> Similar records in ROR: [_insert ROR IDs of similar records if needed_]
