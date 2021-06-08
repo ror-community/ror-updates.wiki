@@ -1,0 +1,185 @@
+# About ROR metadata
+The ROR metadata schema and associated values have largely been inherited from GRID, which provided the seed data for ROR. As ROR begins adding and updating records independently from GRID, it will apply its own metadata rules and policies within the existing metadata structure. Over time, ROR will consider changes to the overall data model, but this is not on the immediate horizon
+
+A single organization record is represented by the JSON structure shown below. The ROR search UI (https://ror.org/search) exposes a subset of the fields in the full schema. 
+```
+{
+   "id":"https://ror.org/013cjyk83",
+   "name":"PSL Research University",
+   "email_address":null,
+   "ip_addresses":[
+      
+   ],
+   "established":2010,
+   "types":[
+      "Education"
+   ],
+   "relationships":[
+      {
+         "label":"ESPCI Paris",
+         "type":"Child",
+         "id":"https://ror.org/03zx86w41"
+      },
+      {
+         "label":"Subcellular Structure and Cellular Dynamics",
+         "type":"Child",
+         "id":"https://ror.org/04w11tv37"
+      },
+      {
+         "label":"École Pratique des Hautes Études",
+         "type":"Child",
+         "id":"https://ror.org/046b3cj80"
+      }
+   ],
+   "addresses":[
+      {
+         "lat":48.854692,
+         "lng":2.33781,
+         "state":null,
+         "state_code":null,
+         "city":"Paris",
+         "geonames_city":{
+            "id":2988507,
+            "city":"Paris",
+            "geonames_admin1":{
+               "name":"Île-de-France",
+               "id":3012874,
+               "ascii_name":"Ile-de-France",
+               "code":"FR.11"
+            },
+            "geonames_admin2":{
+               "name":"Paris",
+               "id":2968815,
+               "ascii_name":"Paris",
+               "code":"FR.11.75"
+            },
+            "license":{
+               "attribution":"Data from geonames.org under a CC-BY 3.0 license",
+               "license":"http://creativecommons.org/licenses/by/3.0/"
+            },
+            "nuts_level1":{
+               "name":"ÎLE DE FRANCE",
+               "code":"FR1"
+            },
+            "nuts_level2":{
+               "name":"Île de France",
+               "code":"FR10"
+            },
+            "nuts_level3":{
+               "name":"Paris",
+               "code":"FR101"
+            }
+         },
+         "postcode":null,
+         "primary":false,
+         "line":null,
+         "country_geonames_id":3017382
+      }
+   ],
+   "links":[
+      "https://www.psl.eu/en/university"
+   ],
+   "aliases":[
+      "Université PSL"
+   ],
+   "acronyms":[
+      "PSL"
+   ],
+   "status":"active",
+   "wikipedia_url":"https://en.wikipedia.org/wiki/PSL_Research_University",
+   "labels":[
+      {
+         "label":"Université de recherche Paris Sciences et Lettres",
+         "iso639":"fr"
+      }
+   ],
+   "country":{
+      "country_name":"France",
+      "country_code":"FR"
+   },
+   "external_ids":{
+      "ISNI":{
+         "preferred":null,
+         "all":[
+            "0000 0004 1784 3645"
+         ]
+      },
+      "OrgRef":{
+         "preferred":null,
+         "all":[
+            "31274670"
+         ]
+      },
+      "Wikidata":{
+         "preferred":null,
+         "all":[
+            "Q1163431"
+         ]
+      },
+      "GRID":{
+         "preferred":"grid.440907.e",
+         "all":"grid.440907.e"
+      }
+   }
+}
+```
+
+
+# Rules for specific metadata elements
+For a full list of metadata elements, see the schema documentation (links forthcoming). 
+
+_`*` indicates a value is required_
+
+## `name`*  
+The official name of the organization used for affiliation purposes (this may be different than the organization's legal name).
+
+Only one name can be included in the primary name field. ROR metadata includes additional fields (`alias`, `labels`, `acronym`) for other versions of an organization’s name so that these versions of the name can also be represented in the metadata record and so that the organization can be discoverable in the registry no matter which version of a name is input by a user in searches and API queries.
+
+The primary name field defaults to English when an English version of an organization’s name is available. 
+
+ROR metadata can support multiple languages and character sets. However, the primary name field uses Latin (Roman) characters only. 
+
+The primary data source for the organization name and formatting thereof is the organization's website.
+
+## `alias` and `labels`  
+_Alias_ is used for one or more alternate forms of the organization name that may be used for affiliation purposes but are not considered the primary name according to official organization policy and/or for the purposes of ROR metadata handling. This field may include both current and historical name variants. ROR does not currently identify which aliases are current versus historical (this is something to address in future iterations of the ROR schema). 
+
+_Labels_ displays versions of the organization name in one or more languages other than that used in the primary name field, with a corresponding language tag based on the two-letter ISO-639 code. 
+
+## `acronym`  
+One or more official acronyms or initialisms for the organization, typically consisting of the first letters of the words in the organization name (e.g., UCLA for “University of California, Los Angeles”). 
+
+## `links`  
+The primary website of the organization. Only one URL should be associated with the record. 
+
+In the case of websites with translated versions that use a language suffix like “/en”, the generic URL (without the language suffix) is used as long as the website resolves without it. Otherwise, the English version will be used. 
+
+## `types`*    
+The type of organization based on a controlled list of categories. An organization always has a type. ROR metadata can support multiple types for a given organization but in most cases, there will just be one type associated with the organization. 
+
+Based on the available information about the organization, curators will use their judgement in determining the appropriate category to assign.
+
+_Allowed types:_
+- **Education**: A university or similar institution involved in providing education and educating/employing researchers
+- **Healthcare**: A medical care facility such as hospital or medical clinic. Excludes medical schools, which should be categorized as “Education”.
+- **Company**: A private for-profit corporate entity involved in conducting or sponsoring research.
+- **Archive**: An organization involved in stewarding research and cultural heritage materials. Includes libraries, museums, and zoos.
+- **Nonprofit**: A non-profit and non-governmental organization involved in conducting or funding research.
+- **Government**: An organization that is part of or operated by a national or regional government and that conducts or supports research. 
+- **Facility**: A specialized facility where research takes place, such as a laboratory or telescope or dedicated research area. 
+- **Other**: Use this category for any organization that does not fit the categories above.
+
+## `external_ids`  
+Other identifiers for the organization (if available). ROR maps its IDs to the following other identifiers: GRID, Wikidata, ISNI, and Crossref Funder Registry (“Fundref”).
+
+There are additional IDs in the existing ROR metadata that are primarily legacy identifiers. These will not be actively curated in new records for the time being: OrgRef, UCAS, CNRS, HESA, UKPRN. 
+
+## `relationships`  
+One or more organizations that the organization is related to. 
+
+Only three types of relations are supported: an organization can have a **parent**, a **child**, or a **related** organization. An organization can have multiple relations but each relation must be classified as either parent, child, or related. 
+
+Given that ROR’s scope is on top-level organizations, the relationships captured in ROR are meant solely to describe relations between top-level organizations, such as a university and an associated hospital.
+
+## `established`  
+The year the organization was established, written as four digits (YYYY). 
