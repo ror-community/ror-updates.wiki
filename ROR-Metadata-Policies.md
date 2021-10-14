@@ -1,7 +1,15 @@
-# About ROR metadata
-The ROR metadata schema and associated values have largely been inherited from GRID, which provided the seed data for ROR. As ROR begins adding and updating records independently from GRID, it will apply its own metadata rules and policies within the existing metadata structure. Over time, ROR will consider changes to the overall data model, but this is not on the immediate horizon
+# Contents
+* [About ROR metadata](#about-ror-metadata)
+* [ROR JSON structure](#ror-json-structure)
+* [JSON schema overview](#json-schema-overview)
+* [Policies for specific metadata elements](#policies-for-specific-metadata-elements)
 
-A single organization record is represented by the JSON structure shown below. The ROR search UI (https://ror.org/search) exposes a subset of the fields in the full schema. 
+# About ROR metadata
+The ROR metadata schema and associated values have largely been inherited from GRID, which provided the seed data for ROR. As ROR begins adding and updating records independently from GRID, it will apply its own metadata rules and policies within the existing metadata structure. Over time, ROR will consider changes to the existing data model, but this is not on the immediate horizon.
+
+A single organization record is represented by the JSON structure shown below. The [ROR search interface](https://ror.org/search) exposes a subset of the fields in the full schema. ROR is considering exposing additional metadata in the search interface in the future. Users can submit feedback about which metadata to expose [here](https://github.com/ror-community/ror-api/issues/157). 
+
+# ROR JSON structure
 ```
 {
    "id":"https://ror.org/013cjyk83",
@@ -124,8 +132,27 @@ A single organization record is represented by the JSON structure shown below. T
 }
 ```
 
+# JSON schema overview
+| Field name    | Definition                                        | Type   | Required | Value required | Remarks                                                                                                                                                    |
+|---------------|---------------------------------------------------|--------|----------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id            | Unique ROR ID for the organization                | String | TRUE     | TRUE           |                                                                                                                                                            |
+| name          | The primary name of the organization              | String | TRUE     | TRUE           |                                                                                                                                                            |
+| email_address | A contact mail address for the organization       | String | FALSE    | FALSE          | Deprecated field - Not actively curating                                                                                                                   |
+| ip_addresses  | IP address(es) associated with the organization   | Array  | FALSE    | FALSE          | Deprecated field - Not actively curating                                                                                                                   |
+| established   | Year the organization was established (CE)        | Number | TRUE     | FALSE          |                                                                                                                                                            |
+| types         | Organization type                                 | Array  | TRUE     | TRUE           | Allowed types: Education, Healthcare, Company, Archive, Nonprofit, Government, Facility, Other                                                             |
+| relationships | Related organizations in ROR                      | Array  | TRUE     | FALSE          | Allowed relationship types: Parent, Child, Related                                                                                                         |
+| addresses     | The organization's location                       | Array  | TRUE     | TRUE           |                                                                                                                                                            |
+| links         | Official website of the organization              | Array  | TRUE     | FALSE          |                                                                                                                                                            |
+| aliases       | Other names the organization is known by          | Array  | TRUE     | FALSE          |                                                                                                                                                            |
+| acronyms      | Acronyms or initialisms for the organization name | Array  | TRUE     | FALSE          |                                                                                                                                                            |
+| status        | Whether the organization is active or not         | String | TRUE     | TRUE           |                                                                                                                                                            |
+| wikipedia_url | Wikipedia link for the organization               | String | TRUE     | FALSE          |                                                                                                                                                            |
+| labels        | Name(s) for the organization in other language(s) | Array  | TRUE     | FALSE          |                                                                                                                                                            |
+| country       | Country where organization is located             | Object | TRUE     | TRUE           |                                                                                                                                                            |
+| external_ids  | Other identifiers for the organization            | Array  | TRUE     | FALSE          | Allowed external IDs: Crossref Funder ID (FundRef), GRID, ISNI, Wikidata. Other external IDs not actively curated include OrgRef, HESA, UCAS, UKPRN, CNRS. |
 
-# Rules for specific metadata elements
+# Policies for specific metadata elements
 For a full list of metadata elements, see the schema documentation (links forthcoming). 
 
 _`*` indicates a value is required_
@@ -169,8 +196,15 @@ _Allowed types:_
 - **Facility**: A specialized facility where research takes place, such as a laboratory or telescope or dedicated research area. 
 - **Other**: Use this category for any organization that does not fit the categories above.
 
+## `addresses` 
+Location details for the organization. Location data comes from Geonames.
+
+A city or specified location is required to populate corresponding data from Geonames, such as latitude/longitude coordinates, state/province/region, and country. 
+
 ## `external_ids`  
-Other identifiers for the organization (if available). ROR maps its IDs to the following other identifiers: GRID, Wikidata, ISNI, and Crossref Funder Registry (“Fundref”).
+Other identifiers for the organization (if available). 
+
+ROR maps its IDs to the following other identifiers: GRID, Wikidata, ISNI, and Crossref Funder Registry (“Fundref”).
 
 There are additional IDs in the existing ROR metadata that are primarily legacy identifiers. These will not be actively curated in new records for the time being: OrgRef, UCAS, CNRS, HESA, UKPRN. 
 
@@ -179,7 +213,7 @@ One or more organizations that the organization is related to.
 
 Only three types of relations are supported: an organization can have a **parent**, a **child**, or a **related** organization. An organization can have multiple relations but each relation must be classified as either parent, child, or related. 
 
-Given that ROR’s scope is on top-level organizations, the relationships captured in ROR are meant solely to describe relations between top-level organizations, such as a university and an associated hospital.
+Given that ROR’s scope is top-level organizations, the relationships captured in ROR are meant solely to describe relations between top-level organizations, such as a university and an associated hospital.
 
 ## `established`  
 The year the organization was established, written as four digits (YYYY). 
