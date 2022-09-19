@@ -77,7 +77,7 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 |<ul><li>-[ ] Do organization staff use it as an affiliation?</li></ul>|Check staff profiles and publications on website, LinkedIn, or other sites.|
 |<ul><li>-[ ] Is the domain name a standalone entity (not a subdomain)?</li></ul>|A subdomain will not necessarily rule the organization out of inclusion, but further investigation may be needed.|
 |<ul><li>-[ ] Are there similar organizations already in ROR?</li></ul>|It may be helpful to find other records in ROR for similar organizations.|
-|<ul><li>-[ ] Is the organization run by more than one person?</li></ul>|The organization should be run by more than one person. Small organizations should appear to be growing.|
+|<ul><li>-[ ] Is the organization comprised of more than one person?</li></ul>|The organization should be comprised of more than one person with corresponding affiliation usage. Small organizations should appear to be growing.|
 |<ul><li>-[ ] Does the organization own the copyright (check bottom of webpage)?</li></ul>|Lack of a statement does not imply lack of ownership but if a statement is present, it can be helpful for evaluating the status of the organization and its relationship to other entities.|
 |<ul><li>-[ ] Is the organization stable/established?</li></ul>|The organization should be premised on long-term stability, i.e., not a grant or other term-limited project).|
 |<ul><li>-[ ] Does the organization have more than one parent?</li></ul>|If the organization has multiple parents, it may benefit from a having its own ID so it can be independently identified.|
