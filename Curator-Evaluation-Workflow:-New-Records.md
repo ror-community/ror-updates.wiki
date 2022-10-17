@@ -87,7 +87,7 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 |:------------- |:-------------|:-------------|
 |University medical center/hospital|Add to ROR (separate record from main university ID)|Ronald Reagan UCLA Medical Center (https://ror.org/04k3jt835)|
 |University medical school|_This is currently under discussion_| |
-|Research center or institute based at a university|_Add to ROR if_: publishing & using that affiliation, have separate funding source(s), dedicated staff, and/or have standalone (separate from university) website and branding.|NCEAS (UC Santa Barbara (https://ror.org/0146z4r19)|
+|Research center or institute based at a university|_Add to ROR if_: publishing & using that affiliation, have separate funding source(s), dedicated staff, and/or have standalone (separate from parent organization) website and branding.|NCEAS (UC Santa Barbara (https://ror.org/0146z4r19)|
 |Museum that is part of a university|_Add to ROR if_: they are producing research and the museum is used as an affiliation.| UC Berkeley Museum of Vertebrate Zoology (https://ror.org/01rdg4502) |
 |Library that is part of a university|_Add to ROR if_: library is separate non-campus-based unit. Otherwise, map to primary ROR ID for university.|California Digital Library (https://ror.org/03yrm5c26)|
 |University press|_Add to ROR if_: used or required as a separate affiliation for publications or grants, maintains a separate website and branding, and/or has independent funding sources.|Cambridge University Press (https://ror.org/03jsdjx34)<br>New York University Press (https://ror.org/01rz15025)|
