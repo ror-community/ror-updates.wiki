@@ -211,9 +211,29 @@ There are additional IDs in the existing ROR metadata that are primarily legacy 
 ## `relationships`  
 One or more organizations that the organization is related to. 
 
-Only three types of relations are supported: an organization can have a **parent**, a **child**, or a **related** organization. An organization can have multiple relations but each relation must be classified as either parent, child, or related. 
+Five types of relations are supported:
 
-Given that ROR’s scope is top-level organizations, the relationships captured in ROR are meant solely to describe relations between top-level organizations, such as a university and an associated hospital.
+- Parent
+- Child
+- Related
+- Successor
+- Predecessor
+
+An organization can have multiple relationships but each relationship must be classified as Parent, Child, Related, Predecessor or Successor.
+
+Given that ROR’s scope is top-level organizations, the relationships captured in ROR are meant solely to describe relationships between top-level organizations, such as a university and an associated hospital.
+
+### Inverse relationships
+
+Parent, Child and Related types must have corresponding relationships in the related record, _except_ in the case of records with status inactive or withdrawn. For example, if Organization A's record contains a relationship to Organization B with type Parent (and both records have status active), Organization B's record must contain a corresponding relationship to Organization A with type Child. 
+
+Predecessor and Successor types may optionally contain corresponding relationships in the related records, but they are not required. For example, if Organization A becomes inactive and contains a relationship to Organization B with type Successor, Organization A may or may not contain a corresponding relationship to Organization A with type Predecessor.
+
+### Relationships to inactive records
+
+Records with status active cannot contain relationships to records with status inactive or withdrawn, _except_ for relationships with type Predecessor.
+
+Records with status inactive or withdrawn may have relationships to records with status active, for the sake of preserving the record data at the time the record status was changed to inactive or withdrawn. These are not considering current relationships and do not require corresponding relationships in related records.
 
 ## `established`  
 The year the organization was established, written as four digits (YYYY). 
