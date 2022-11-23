@@ -196,6 +196,15 @@ _Allowed types:_
 - **Facility**: A specialized facility where research takes place, such as a laboratory or telescope or dedicated research area. 
 - **Other**: Use this category for any organization that does not fit the categories above.
 
+## `status`* 
+The status of the organization.   
+
+_Allowed statuses:_
+- **active**: An organization that is actively producing research outputs.
+- **inactive**: An organization that has ceased operation or producing research outputs.
+- **withdrawn**: A record that was created in error or determined by the ROR curation team to no longer be in scope for the registry.
+
+
 ## `addresses` 
 Location details for the organization. Location data comes from Geonames.
 
