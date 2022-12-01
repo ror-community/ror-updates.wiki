@@ -204,6 +204,7 @@ _Allowed statuses:_
 - **inactive**: An organization that has ceased operation or producing research outputs.
 - **withdrawn**: A record that was created in error or determined by the ROR curation team to no longer be in scope for the registry.
 
+A record with a status of inactive or withdrawn may have one or more successor organizations listed in its relationships. Successor relationships indicate that another organization continues the work of an organization that has become inactive or has been withdrawn.
 
 ## `addresses` 
 Location details for the organization. Location data comes from Geonames.
