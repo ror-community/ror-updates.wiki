@@ -162,9 +162,9 @@ The official name of the organization used for affiliation purposes (this may be
 
 Only one name can be included in the primary name field. ROR metadata includes additional fields (`alias`, `labels`, `acronym`) for other versions of an organization’s name so that these versions of the name can also be represented in the metadata record and so that the organization can be discoverable in the registry no matter which version of a name is input by a user in searches and API queries.
 
-The primary name field defaults to English when an English version of an organization’s name is available. 
+Historically, GRID defaulted to the the English form for the primary name when an English version was available. ROR supports whatever is preferred by the organization, with the caveat that the primary name can only be rendered using Latin (Roman) characters. 
 
-ROR metadata can support multiple languages and character sets. However, the primary name field uses Latin (Roman) characters only. 
+ROR metadata in all other name fields can support multiple languages and character sets. 
 
 The primary data source for the organization name and formatting thereof is the organization's website.
 
@@ -188,7 +188,7 @@ Based on the available information about the organization, curators will use the
 
 _Allowed types:_
 - **Education**: A university or similar institution involved in providing education and educating/employing researchers
-- **Healthcare**: A medical care facility such as hospital or medical clinic. Excludes medical schools, which should be categorized as “Education”.
+- **Healthcare**: A medical care facility such as hospital or medical clinic. Excludes medical colleges/universities, which should be categorized as “Education”.
 - **Company**: A private for-profit corporate entity involved in conducting or sponsoring research.
 - **Archive**: An organization involved in stewarding research and cultural heritage materials. Includes libraries, museums, and zoos.
 - **Nonprofit**: A non-profit and non-governmental organization involved in conducting or funding research.
@@ -204,7 +204,7 @@ _Allowed statuses:_
 - **inactive**: An organization that has ceased operation or producing research outputs.
 - **withdrawn**: A record that was created in error or determined by the ROR curation team to no longer be in scope for the registry.
 
-A record with a status of inactive or withdrawn may have one or more successor organizations listed in its relationships. Successor relationships indicate that another organization continues the work of an organization that has become inactive or has been withdrawn.
+A record with a status of inactive or withdrawn may have one or more successor organizations listed in its relationships. Successor relationships indicate that another organization continues the work of an organization that has become inactive or has been withdrawn. Records may likewise indicate predecessor organizations in the case of mergers or other forms of subsumption, but there is no requirement that either successor or predecessor relationships be bidirectional. 
 
 ## `addresses` 
 Location details for the organization. Location data comes from Geonames.
@@ -216,7 +216,7 @@ Other identifiers for the organization (if available).
 
 ROR maps its IDs to the following other identifiers: GRID, Wikidata, ISNI, and Crossref Funder Registry (“Fundref”).
 
-There are additional IDs in the existing ROR metadata that are primarily legacy identifiers. These will not be actively curated in new records for the time being: OrgRef, UCAS, CNRS, HESA, UKPRN. 
+There are additional IDs in the existing ROR metadata that are primarily legacy identifiers. These will not be actively curated in new records, are removed automatically in some forms of updates, and will be removed entirely at some point in the future: OrgRef, UCAS, CNRS, HESA, UKPRN. 
 
 ## `relationships`  
 One or more organizations that the organization is related to. 
