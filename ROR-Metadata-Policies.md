@@ -7,7 +7,7 @@
 # About ROR metadata
 The ROR metadata schema and associated values have largely been inherited from GRID, which provided the seed data for ROR. As ROR begins adding and updating records independently from GRID, it will apply its own metadata rules and policies within the existing metadata structure. Over time, ROR will explore changes to the existing data model.
 
-A single organization record is represented by the JSON structure shown below. The [ROR search interface](https://ror.org/search) exposes a subset of the fields in the full schema. ROR is considering exposing additional metadata in the search interface in the future. Users can submit feedback about which metadata to expose by creating a [feature request](https://github.com/ror-community/ror-roadmap/issues/new?assignees=&labels=feature&template=feature_request.md&title=%5BFEATURE%5D) in the [ror-roadmap](https://github.com/ror-community/ror-roadmap/issues/new/choose) repository. 
+A single organization record is represented by the JSON structure shown below. The [ROR search interface](https://ror.org/search) exposes a subset of the fields in the full schema. Users can submit feedback about which metadata to expose by creating a [feature request](https://github.com/ror-community/ror-roadmap/issues/new?assignees=&labels=feature&template=feature_request.md&title=%5BFEATURE%5D) in the [ror-roadmap](https://github.com/ror-community/ror-roadmap/issues/new/choose) repository. 
 
 # ROR JSON structure
 ```
