@@ -24,6 +24,7 @@ Look up the name of the organization in the front-end search interface (https://
 If the organization does not show up immediately in search results, do another sanity check to make sure it is not entered in the registry under other versions of the name, i.e.:
 * Versions of the name in multiple languages 
 * Acronyms
+* External identifiers provided in the request such as Wikidata, ISNI, or Funder IDs.
 
 You can also use the URL in the ROR record to help identify a match in cases where you don't find a match on the name itself. 
 
