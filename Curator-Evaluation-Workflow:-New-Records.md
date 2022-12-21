@@ -74,7 +74,7 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 
 | Question        | Guidance           |
 |:------------- |:-------------|
-|<ul><li>-[ ] Is the organization used as an affiliation for a journal or data publication?</li></ul>|Check publications on organization website, or search Google Scholar, Crossref, or other indexes. |
+|<ul><li>-[ ] Is the organization used as an affiliation for a journal or data publication?</li></ul>|Check publications on organization website, or search Google Scholar, Crossref, or other indexes. Preprint and other forms of pending publication may be considered, but credibility of the venue and the publication history of authors should be taken into account.|
 |<ul><li>-[ ] Do organization staff use it as an affiliation?</li></ul>|Check staff profiles and publications on website, LinkedIn, or other sites.|
 |<ul><li>-[ ] Is the domain name a standalone entity (not a subdomain)?</li></ul>|A subdomain will not necessarily rule the organization out of inclusion, but further investigation may be needed.|
 |<ul><li>-[ ] Are there similar organizations already in ROR?</li></ul>|It may be helpful to find other records in ROR for similar organizations.|
