@@ -171,7 +171,7 @@ The primary data source for the organization name and formatting thereof is the 
 ## `alias` and `labels`  
 _Alias_ is used for one or more alternate forms of the organization name that may be used for affiliation purposes but are not considered the primary name according to official organization policy and/or for the purposes of ROR metadata handling. This field may include both current and historical name variants. ROR does not currently identify which aliases are current versus historical (this is something to address in future iterations of the ROR schema). 
 
-_Labels_ displays versions of the organization name in one or more languages other than that used in the primary name field, with a corresponding language tag based on the two-letter ISO-639 code. 
+_Labels_ displays equivalent versions of the organization name in one or more languages other than that used in the primary name field, with a corresponding language tag based on the two-letter ISO-639 code. 
 
 ## `acronym`  
 One or more official acronyms or initialisms for the organization, typically consisting of the first letters of the words in the organization name (e.g., UCLA for “University of California, Los Angeles”). 
