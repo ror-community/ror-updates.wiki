@@ -231,6 +231,8 @@ Five types of relations are supported:
 
 An organization can have multiple relationships but each relationship must be classified as Parent, Child, Related, Predecessor or Successor.
 
+### Relationship types
+
 Parent/child relationships indicate a relationship where the parent exercises control (supervisory, administrative, or financial) over the child, or the child is a component of the parent entity, like a research center within a university. The "related" relationship type denotes less defined connections, such as resource sharing or participation without direct control. Successor and predecessor relationships track organizational continuity and used when an entity ceases operations or to redirect from erroneous records to correct ones.
 
 ### Inverse relationships
