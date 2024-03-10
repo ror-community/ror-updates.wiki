@@ -99,8 +99,19 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 |Corporate research consultancy|_Add to ROR if_: they are producing and publishing research.| Mountain Data Group (https://ror.org/01sah3s84)<br>Dragonfly Data Science (https://ror.org/00jsnkt88) |
 |Environmental monitoring group/project|_Add to ROR if_: they are producing or publishing research and it is an established, long-term project (already collecting data, not just a funded project).| Hummingbird Monitoring Network (https://ror.org/03kdbx663)|
 |Sub-level government agency, office, organization|_Add to ROR if_: a funding office, used as an affiliation, is a research facility, or is a government repository. If a request does not come from the requesting agency, confirm with the agency how it should be represented.| NIST Center for Neuron Research (https://ror.org/05qgcra83)|
-|Publisher/repository|_Add to ROR if_: they are actively publishing/disseminating research, and/or if their staff publishes research using the publisher as an affiliation. Publishers should ideally have evidence of publishing activities outside a single journal. For further verification, check if they register DOIs through a [DOI registration agency](https://www.doi.org/registration_agencies.html) and/or if they are listed in an existing publisher index such as Association of University Presses, DOAJ, Sherpa Romeo, or others.|PLOS (https://ror.org/008zgvp64)<br>American Physical Society (https://ror.org/05j8hg602)<br>Springer Nature (https://ror.org/01ebjwm20) |
 |Journal|_Do not add to ROR if_: individual journal (ISSN is the appropriate identifier for journals).| |
+
+# Guidance for evaluating publishers
+
+While publishers of research literature are in scope for ROR, because almost any entity can act as a publisher, the organizations should be additionally evaluated across several axes:
+
+* **Discrete organizations**: Publishers should be discrete organizations, preferably with corresponding legal status and staff. Publisher imprints or other types of sub-units should be identified with the ROR IDs for their parent organizations.
+* **Extent of publications**: Publishers should have evidence of publication activities across time and including many works. For serial publications, ideally publishers should have evidence of having published more than one serial, however long-standing publishers of individual serials may qualify on a case-by-case basis, relative to all other factors or scope considerations.
+* **Persistent identification**: Publishers should ideally demonstrate persistent identification of their works, such as registering articles with DOIs, ARKs, or similar identifiers. Explicitly, requesting a ROR ID for use in publishing workflows can demonstrate this intent and should be weighed against evidence of similar efforts by the publisher (e.g. the integration of other PIDs, such as ORCID IDs for authors).
+* **Editorial staff**: Publishers should have multiple editors, staff or outside contributors to their management. 
+* **Published authors**: Publishers should publish works by more than one author or a small number of authors.
+* **External indexing**: Published works should ideally have external indexing in services like DOAJ, open or commercial research aggregators, or national-level services.
+* **Ethics**: Publishers should demonstrate review procedures and a commitment to research integrity and ethical publishing practices, as demonstrated by adherence to the principles outlined by [COPE](https://publicationethics.org/guidance/Guidelines) or similar standards.
 
 # Templates for frequently used comments
 ## Declining a new record request because it is not a research organization (out of scope)
