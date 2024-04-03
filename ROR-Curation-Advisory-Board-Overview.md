@@ -16,4 +16,4 @@ The curation advisory board is modeled after journal editorial boards and grant 
 
 Board participation and collaboration takes place primarily asynchronously via Github, Google Docs, email, and other tools. The board currently holds a monthly conference call to discuss major decisions that need to be made or policies that need further refinement. 
 
-The core tasks of reviewing proposed changes and/or policy and workflow updates and participating in a monthly conference call represents 1-2 hours per month. Board members may take on additional tasks and projects according to their availability and interests. Depending on future developments with regard to COVID-19 and travel, there may be face-to-face meetings for in-depth discussions and collaborative work sessions. ROR will provide travel funding so that all advisory board members are able to attend. 
+The core tasks of reviewing proposed changes and/or policy and workflow updates and participating in a monthly conference call represents 1-2 hours per month. Board members may take on additional tasks and projects according to their availability and interests. 
