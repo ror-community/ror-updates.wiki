@@ -446,7 +446,7 @@ A city or specified location is required to populate corresponding data from Geo
 
 ### Multiple locations
 
-While version 2 of the ROR schema supports multiple locations, additional locations should only be added where the organization fully exists in more than one location. Offices, satellite campuses, or facilities that are otherwise constituent to, but located separately from, the primary location of the organization do not warrant inclusion of additional location values. 
+While version 2 of the ROR schema supports multiple locations, additional locations should only be added where the organization fully exists in more than one location. Offices, satellite campuses, or facilities that are otherwise constituent to, but located separately from, the organization do not warrant inclusion of additional location values. 
 
 ## `external_ids`  
 Other identifiers for the organization (if available). 
