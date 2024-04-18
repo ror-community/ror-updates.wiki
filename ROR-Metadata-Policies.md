@@ -441,7 +441,12 @@ _Allowed statuses:_
 A record with a status of inactive or withdrawn may have one or more successor organizations listed in its relationships. Successor relationships indicate that another organization continues the work of an organization that has become inactive or has been withdrawn. Records may likewise indicate predecessor organizations in the case of mergers or other forms of subsumption, but there is no requirement that either successor or predecessor relationships be bidirectional. 
 
 ## `locations.geonames_id`* 
-A city or specified location is required to populate corresponding data from Geonames, such as latitude/longitude coordinates, state/province/region, and country. 
+A city or specified location is required to populate corresponding data from Geonames, such as latitude/longitude coordinates, state/province/region, and country.
+
+
+### Multiple locations
+
+While version 2 of the ROR schema supports multiple locations, additional locations should only be added where the organization fully exists in more than one location. Offices, satellite campuses, or facilities that are otherwise constituent to, but located separately from, the primary location of the organization do not warrant inclusion of additional location values. 
 
 ## `external_ids`  
 Other identifiers for the organization (if available). 
