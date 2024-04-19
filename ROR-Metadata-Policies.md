@@ -407,7 +407,7 @@ The primary data source for the organization name and formatting thereof is the 
 `names.types.label` values are equivalent versions of the organization name in one or more languages other than that used as the `ror_display` name.
 
 ## `names.types.acronym`  
-One or more official acronyms or initialisms for the organization, typically consisting of the first letters of the words in the organization name (e.g., UCLA for “University of California, Los Angeles”). 
+One or more official acronyms or initialisms for the organization, typically consisting of the first letters of the words in the organization name (e.g., UCLA for “University of California, Los Angeles”). Anything which includes a part of the name (e.g. UC Los Angeles) should be listed as names.types.alias` instead.
 
 ## `links.website`  
 The primary website of the organization. Only one URL should be associated with the record. 
