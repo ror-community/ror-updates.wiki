@@ -427,7 +427,7 @@ _Allowed types:_
 - **Nonprofit**: A non-profit and non-governmental organization involved in conducting or funding research.
 - **Government**: An organization that is part of or operated by a national or regional government and that conducts or supports research. 
 - **Facility**: A specialized facility where research takes place, such as a laboratory or telescope or dedicated research area. 
-- **Funder**: An organization that funds research. 
+- **Funder**: An organization that funds research or provides in kinds support. 
 - **Other**: Use this category for any organization that does not fit the categories above.
 
 ## `status`* 
