@@ -58,7 +58,7 @@ Investigate the nature of the organization and the research it is involved in. T
 Go through the [checklist for evaluating new organizations](#checklist-for-evaluating-new-organizations) below in order to gather sufficient information to make a decision. 
 
 :green_circle: _If you can answer "Yes" to most or all of the questions below:_
-* Approve the request. Add a comment to the Github issue summarizing your recommendation, and move the Github issue to the next appropriate column on the project board. 
+* Approve the request. Add a comment to the Github issue summarizing your recommendation, and move the Github issue move the issue to the "Reviewed" column on the project board. 
 * If you identified additional metadata about the organization not already included in the request (i.e., a Wikidata ID not previously provided), add it to the Github issue. 
 
 :large_orange_diamond: _If the results are mixed or if you have doubts or questions:_
@@ -68,7 +68,10 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 * Move the issue to the "Needs discussion" column on the Github project board and explain your reasoning in a Github comment.
 
 :red_square: _If you determine the organization is not in scope:_
-* Explain your reasoning in a Github comment and move the issue to the "Ready for sign-off" column.
+1. Explain your reasoning in a Github comment 
+2. Move the issue to the "Declined requests" column
+3. Apply the `Out of Scope` label
+4. Close the Github issue
 
 # Checklist for evaluating new organizations
 
