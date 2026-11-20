@@ -401,10 +401,14 @@ ROR metadata in all other name fields can support multiple languages and charact
 
 The primary data source for the organization name and formatting thereof is the organization's website.
 
+For a company, the `ror_display` value is the name with the country in parentheses, for example `Company Name (United States)`. Add the same value as a `label`. Add the name without the country as a `label` only if the company has no parent.
+
 ## `names.types.alias` and `names.types.label`  
 `names.types.alias` values are used for one or more alternate forms of the organization name that may be used for affiliation purposes but are not considered the primary name according to official organization policy and/or for the purposes of ROR metadata handling. This field may include both current and historical name variants. ROR does not currently identify which aliases are current versus historical (this is something we may address in future iterations of the ROR schema).
 
 `names.types.label` values are equivalent versions of the organization name in one or more languages other than that used as the `ror_display` name.
+
+Each name value occurs one time across `ror_display`, `alias`, `label` and `acronym`. The only exception is the `ror_display` value. It is also a `label`. Compare values without regard to letter case. Remove an alias that is different from another name only in letter case.
 
 ## `names.types.acronym`  
 One or more official acronyms or initialisms for the organization, typically consisting of the first letters of the words in the organization name (e.g., UCLA for “University of California, Los Angeles”). Anything which includes a part of the name (e.g. UC Los Angeles) or is otherwise an abbreviated form should be listed as names.types.alias` instead.
@@ -413,6 +417,11 @@ One or more official acronyms or initialisms for the organization, typically con
 The primary website of the organization. Only one URL should be associated with the record. 
 
 In the case of websites with translated versions that use a language suffix like “/en”, the generic URL (without the language suffix) is used as long as the website resolves without it.
+
+Use a website only if it loads the organization's own site. Do not add dead links, parked domains or social media pages.
+
+## `domains`
+A domain belongs only to the organization whose website is at that host. A subunit does not use the domain of its parent. Leave the field empty if the website is a path under another host, or if another record already has the domain.
 
 ## `types`*    
 The type of organization based on a controlled list of categories. An organization always has a type. ROR metadata can support multiple types for a given organization but in most cases, there will just be one type associated with the organization. 
@@ -440,6 +449,10 @@ _Allowed statuses:_
 
 A record with a status of inactive or withdrawn may have one or more successor organizations listed in its relationships. Successor relationships indicate that another organization continues the work of an organization that has become inactive or has been withdrawn. Records may likewise indicate predecessor organizations in the case of mergers or other forms of subsumption, but there is no requirement that either successor or predecessor relationships be bidirectional. 
 
+If two records describe the same organization, keep the older record. Change the newer record to `withdrawn` and add the older record as its successor. The older record usually has the external IDs and more use in the literature.
+
+If a new request matches a `withdrawn` record of the same organization, change that record back to `active` and update it. Do not create a new record.
+
 ## `locations.geonames_id`* 
 A city or specified location is required to populate corresponding data from Geonames, such as latitude/longitude coordinates, state/province/region, and country.
 
@@ -454,6 +467,8 @@ Other identifiers for the organization (if available).
 ROR maps its IDs to the following other identifiers: GRID, Wikidata, ISNI, and Crossref Funder Registry (“fundref”).
 
 There are additional IDs in the existing v1 metadata that are primarily legacy identifiers. These will not be actively curated in new records, are removed automatically when a record is updated, and are removed entirely in version 2 of the ROR schema: OrgRef, UCAS, CNRS, HESA, UKPRN. 
+
+Add a new Funder ID to `fundref.all`. Set `fundref.preferred` only if the record has no preferred value. If a funder merged into another organization, put its Funder ID on the inactive predecessor record, not on the successor.
 
 ## `relationships`  
 One or more organizations that the organization is related to. 

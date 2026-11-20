@@ -92,7 +92,7 @@ Go through the [checklist for evaluating new organizations](#checklist-for-evalu
 | Type of organization        | Guidance           |Examples    |
 |:------------- |:-------------|:-------------|
 |University medical center/hospital|Add to ROR (separate record from main university ID)|Ronald Reagan UCLA Medical Center (https://ror.org/04k3jt835)|
-|University medical school|_Out of scope for ROR, except in cases where the medical school has a care component operating independently from its parent organization and has staff serving exclusively in this capacity_| |
+|University medical school or school of public health|_Out of scope for ROR, except in cases where the medical school has a care component operating independently from its parent organization and has staff serving exclusively in this capacity_| |
 |Research center or institute based at a university|_Add to ROR if_: publishing & using that affiliation, have separate funding source(s), dedicated staff, multiple parents, funding, use, or resource acknowledgements from other organizations, was previously independent or part of other organizations, and/or have standalone (separate from parent organization) website and branding.|NCEAS (UC Santa Barbara (https://ror.org/0146z4r19)|
 |Museum that is part of a university|_Add to ROR if_: they are producing research and the museum is used as an affiliation.| UC Berkeley Museum of Vertebrate Zoology (https://ror.org/01rdg4502) |
 |Library that is part of a university|_Add to ROR if_: library is separate non-campus-based unit. Otherwise, map to primary ROR ID for university.|California Digital Library (https://ror.org/03yrm5c26)|
